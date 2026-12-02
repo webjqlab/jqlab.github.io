@@ -6,6 +6,7 @@
     "name_surname": "Carlo Mastroianni",
     "link": "https://scholar.google.com/citations?user=OTrR4lAAAAAJ",
     "orcid": "https://orcid.org/0000-0001-6269-4931",
+    "scopus_id": "8959794200",
     "homepage": "https://staff.icar.cnr.it/mastroianni/"
   },
   {
@@ -15,6 +16,7 @@
     "name_surname": "Francesco D’Amore",
     "link": "https://scholar.google.com/citations?user=DQu9OzcAAAAJ",
     "orcid": "https://orcid.org/0000-0001-5176-5706",
+    "scopus_id": "7005275661",
     "homepage": "https://www.icar.cnr.it/persone/18745/"
   },
   {
@@ -24,6 +26,7 @@
     "name_surname": "Andrea Giordano",
     "link": "https://scholar.google.com/citations?user=siKqs8UAAAAJ",
     "orcid": "https://orcid.org/0000-0001-8835-0328",
+    "scopus_id": null,
     "homepage": "https://www.icar.cnr.it/persone/giordano-2/"
   },
   {
@@ -33,6 +36,7 @@
     "name_surname": "Luigi Pontieri",
     "link": "https://scholar.google.com/citations?user=MgYDorsAAAAJ",
     "orcid": "https://orcid.org/0000-0003-4513-0362",
+    "scopus_id": "6602455538",
     "homepage": "https://www.icar.cnr.it/persone/pontieri/"
   },
   {
@@ -42,6 +46,7 @@
     "name_surname": "Luca Salatino",
     "link": "https://scholar.google.com/scholar?q=author%3A%22Luca+Salatino%22+quantum",
     "orcid": "https://orcid.org/0000-0002-0199-847X",
+    "scopus_id": null,
     "homepage": null
   },
   {
@@ -51,6 +56,7 @@
     "name_surname": "Andrea Vinci",
     "link": "https://scholar.google.com/citations?user=qbrUdu4AAAAJ",
     "orcid": "https://orcid.org/0000-0002-1011-1885",
+    "scopus_id": "7003799555",
     "homepage": "https://staff.icar.cnr.it/vinci/"
   },
   {
@@ -60,6 +66,7 @@
     "name_surname": "Francesco Plastina",
     "link": "https://scholar.google.com/citations?user=mNuQgh0AAAAJ",
     "orcid": "https://orcid.org/0000-0001-9615-8598",
+    "scopus_id": "7003575697",
     "homepage": "https://web.cs.infn.it/wordpress/2025/01/20/francesco-plastina/"
   },
   {
@@ -69,6 +76,7 @@
     "name_surname": "Nicolino Biagio Lo Gullo",
     "link": "https://scholar.google.com/citations?user=bKPIpA8AAAAJ",
     "orcid": "https://orcid.org/0000-0002-8178-9570",
+    "scopus_id": "23978363800",
     "homepage": "https://www.icar.cnr.it/en/associati-di-ricerca/lo-gullo-nicolino/"
   },
   {
@@ -78,6 +86,7 @@
     "name_surname": "Francesco Perciavalle",
     "link": "https://scholar.google.com/citations?user=lVuwcosAAAAJ",
     "orcid": "https://orcid.org/0009-0004-2558-8581",
+    "scopus_id": null,
     "homepage": "https://phd2.df.unipi.it/studenti/profili/?smid=2400"
   },
   {
@@ -87,6 +96,7 @@
     "name_surname": "Michele Pisarra",
     "link": "https://scholar.google.com/citations?user=RAW8n_sAAAAJ",
     "orcid": "https://orcid.org/0000-0003-2440-0909",
+    "scopus_id": "26531872300",
     "homepage": "https://imdeananociencia.org/home-en/people/item/pisarra"
   },
   {
@@ -96,6 +106,7 @@
     "name_surname": "Jacopo Settino",
     "link": "https://scholar.google.com/citations?user=-oOAR7YAAAAJ",
     "orcid": "https://orcid.org/0000-0002-7425-4594",
+    "scopus_id": "57221096838",
     "homepage": "https://www.icar.cnr.it/persone/settino-2/"
   },
   {
@@ -105,6 +116,7 @@
     "name_surname": "Antonello Sindona",
     "link": "https://scholar.google.com/scholar?q=author%3A%22Antonello+Sindona%22+quantum",
     "orcid": "https://orcid.org/0000-0003-2994-8578",
+    "scopus_id": "6602340729",
     "homepage": null
   }
 ]

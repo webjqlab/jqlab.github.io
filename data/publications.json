@@ -1,0 +1,128 @@
+[
+  {
+    "year": 2026,
+    "journal": "Chaos",
+    "title": "Forecasting low-dimensional turbulence via multi-dimensional hybrid quantum reservoir computing",
+    "authors": "Luca Salatino, Luca Mariani, Andrea Giordano, Francesco D’Amore, Carlo Mastroianni, Luigi Pontieri, Andrea Vinci, Christian N. Gencarelli, Leonardo Primavera, Francesco Plastina, Jacopo Settino and Francesco Carbone",
+    "summary": "Hybrid quantum–classical reservoir computing for forecasting chaotic dynamics in models of fluid dynamics, including the Lorenz system.",
+    "topics": [
+      "Quantum AI",
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1063/5.0334540"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.04006"
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "journal": "Array",
+    "title": "Assessing projected quantum kernels for the classification of IoT data",
+    "authors": "Francesco D’Amore, Luca Mariani, Carlo Mastroianni, Francesco Plastina, Luca Salatino, Jacopo Settino and Andrea Vinci",
+    "summary": "Uses projected quantum kernels to classify Internet of Things data.",
+    "topics": [
+      "Quantum AI",
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1016/j.array.2026.100695"
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "journal": "Physical Review Applied",
+    "title": "Memory-augmented hybrid quantum reservoir computing",
+    "authors": "Jacopo Settino, Luca Salatino, L. Mariani, Francesco D’Amore, Marwan Channab, Ludovico Bozzolo, S. Vallisa, Paola Barillà, Antonio Policicchio, Nicolino Biagio Lo Gullo, Andrea Giordano, Carlo Mastroianni and Francesco Plastina",
+    "summary": "A memory-augmented hybrid quantum reservoir computing approach for quantum dynamics and time-series prediction.",
+    "topics": [
+      "Quantum AI",
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1103/wzwv-7rk2"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "journal": "IEEE Transactions on Smart Grid",
+    "title": "Assessing Quantum Computing Performance for Energy Optimization in a Prosumer Community",
+    "authors": "C. Mastroianni, F. Plastina, L. Scarcello, J. Settino and A. Vinci",
+    "summary": "Quantum computing approaches to scheduling electricity use in a prosumer community.",
+    "topics": [
+      "Algorithms & optimisation",
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1109/TSG.2023.3286106"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2311.10594"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "journal": "Physical Review A",
+    "title": "Variational Gibbs state preparation on noisy intermediate-scale quantum devices",
+    "authors": "Mirko Consiglio, Jacopo Settino, Andrea Giordano, Carlo Mastroianni, Francesco Plastina, Salvatore Lorenzo, Sabrina Maniscalco, John Goold and Tony J. G. Apollaro",
+    "summary": "Studies variational preparation of Gibbs states on noisy intermediate-scale quantum devices.",
+    "topics": [
+      "Quantum AI",
+      "Algorithms & optimisation"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1103/PhysRevA.110.012445"
+      }
+    ]
+  },
+  {
+    "year": 2024,
+    "journal": "IEEE Transactions on Quantum Engineering",
+    "title": "Variational Quantum Algorithms for the Allocation of Resources in a Cloud/Edge Architecture",
+    "authors": "Carlo Mastroianni, Francesco Plastina, Jacopo Settino and Andrea Vinci",
+    "summary": "Applies variational quantum algorithms to resource allocation in cloud/edge architectures.",
+    "topics": [
+      "Algorithms & optimisation",
+      "Applications"
+    ],
+    "links": [
+      {
+        "label": "DOI / Journal",
+        "url": "https://doi.org/10.1109/TQE.2024.3398410"
+      }
+    ]
+  },
+  {
+    "year": 2023,
+    "journal": "Scientific Reports",
+    "title": "A hybrid classical-quantum approach to speed-up Q-learning",
+    "authors": "A. Sannia, A. Giordano, N. Lo Gullo, C. Mastroianni and F. Plastina",
+    "summary": "A hybrid quantum–classical approach to sampling actions in reinforcement learning.",
+    "topics": [
+      "Quantum AI"
+    ],
+    "links": [
+      {
+        "label": "DOI / Open article",
+        "url": "https://doi.org/10.1038/s41598-023-30990-5"
+      }
+    ]
+  }
+]
