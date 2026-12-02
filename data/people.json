@@ -1,0 +1,110 @@
+[
+  {
+    "partner": "CNR-ICAR",
+    "priority": 1,
+    "role": "Scientific coordinator",
+    "name_surname": "Carlo Mastroianni",
+    "link": "https://scholar.google.com/citations?user=OTrR4lAAAAAJ",
+    "orcid": "https://orcid.org/0000-0001-6269-4931",
+    "homepage": "https://staff.icar.cnr.it/mastroianni/"
+  },
+  {
+    "partner": "CNR-ICAR",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Francesco D’Amore",
+    "link": "https://scholar.google.com/citations?user=DQu9OzcAAAAJ",
+    "orcid": "https://orcid.org/0000-0001-5176-5706",
+    "homepage": "https://www.icar.cnr.it/persone/18745/"
+  },
+  {
+    "partner": "CNR-ICAR",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Andrea Giordano",
+    "link": "https://scholar.google.com/citations?user=siKqs8UAAAAJ",
+    "orcid": "https://orcid.org/0000-0001-8835-0328",
+    "homepage": "https://www.icar.cnr.it/persone/giordano-2/"
+  },
+  {
+    "partner": "CNR-ICAR",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Luigi Pontieri",
+    "link": "https://scholar.google.com/citations?user=MgYDorsAAAAJ",
+    "orcid": "https://orcid.org/0000-0003-4513-0362",
+    "homepage": "https://www.icar.cnr.it/persone/pontieri/"
+  },
+  {
+    "partner": "CNR-ICAR",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Luca Salatino",
+    "link": "https://scholar.google.com/scholar?q=author%3A%22Luca+Salatino%22+quantum",
+    "orcid": "https://orcid.org/0000-0002-0199-847X",
+    "homepage": null
+  },
+  {
+    "partner": "CNR-ICAR",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Andrea Vinci",
+    "link": "https://scholar.google.com/citations?user=qbrUdu4AAAAJ",
+    "orcid": "https://orcid.org/0000-0002-1011-1885",
+    "homepage": "https://staff.icar.cnr.it/vinci/"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 1,
+    "role": "Scientific coordinator",
+    "name_surname": "Francesco Plastina",
+    "link": "https://scholar.google.com/citations?user=mNuQgh0AAAAJ",
+    "orcid": "https://orcid.org/0000-0001-9615-8598",
+    "homepage": "https://web.cs.infn.it/wordpress/2025/01/20/francesco-plastina/"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Nicolino Biagio Lo Gullo",
+    "link": "https://scholar.google.com/citations?user=bKPIpA8AAAAJ",
+    "orcid": "https://orcid.org/0000-0002-8178-9570",
+    "homepage": "https://www.icar.cnr.it/en/associati-di-ricerca/lo-gullo-nicolino/"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Francesco Perciavalle",
+    "link": "https://scholar.google.com/citations?user=lVuwcosAAAAJ",
+    "orcid": "https://orcid.org/0009-0004-2558-8581",
+    "homepage": "https://phd2.df.unipi.it/studenti/profili/?smid=2400"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Michele Pisarra",
+    "link": "https://scholar.google.com/citations?user=RAW8n_sAAAAJ",
+    "orcid": "https://orcid.org/0000-0003-0551-1603",
+    "homepage": "https://imdeananociencia.org/home-en/people/item/pisarra"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Jacopo Settino",
+    "link": "https://scholar.google.com/citations?user=-oOAR7YAAAAJ",
+    "orcid": "https://orcid.org/0000-0002-7425-4594",
+    "homepage": "https://www.icar.cnr.it/persone/settino-2/"
+  },
+  {
+    "partner": "University of Calabria",
+    "priority": 2,
+    "role": "Research team",
+    "name_surname": "Antonello Sindona",
+    "link": "https://scholar.google.com/scholar?q=author%3A%22Antonello+Sindona%22+quantum",
+    "orcid": "https://orcid.org/0000-0003-2994-8578",
+    "homepage": null
+  }
+]
